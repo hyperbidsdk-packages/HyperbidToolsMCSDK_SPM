@@ -19,8 +19,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperbidToolsMCSDK",
-            url: "https://topon-sdk-release.oss-cn-hangzhou.aliyuncs.com/MCSDK/iOS/v4.2.11/overseas/sdks/MCSDK.zip",
-            checksum: "6c08d3d54680db7dfdd87cd9b11780c15835f467012e1a86387cc6ca66022aba"
+            url: "https://topon-sdk-release.oss-cn-hangzhou.aliyuncs.com/MCSDK/iOS/v4.2.12/overseas/sdks/MCSDK-4.2.12.zip",
+            checksum: "ec31e510b6de2260aabf14200f06fe9d086447a1fe7719d7fd0fe50e46b27cb4"
         )
     ]
 )
